@@ -1,0 +1,39 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" MasterPageFile="~/MasterPage1.master" CodeFile="Product.master.cs" Inherits="Product" %>
+
+<asp:Content ContentPlaceHolderID="head" runat="server">
+     <style type="text/css">
+        
+         .auto-style9 {
+             height: 95px;
+             text-align: center;
+         }
+         .auto-style10 {
+             text-align: center;
+             height: 56px;
+             margin-bottom: 0px;
+         }
+    </style>
+
+    <asp:ContentPlaceHolder ID="head1" runat="server">
+    </asp:ContentPlaceHolder>
+    </asp:Content>
+
+
+<asp:Content ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
+    <div id="header">
+            <h1 class="auto-style10">Product Details</h1>
+        </div>
+        <div>
+            <div class="auto-style9">
+                You Have Product&nbsp; your cart (&nbsp;<asp:Label ID="lblCartNum" runat="server"></asp:Label>
+                )&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="../AddtoCart/Cart.aspx">&nbsp;Show cart</a><br />
+                <br />
+                <br />
+                
+            </div>
+            <asp:ContentPlaceHolder ID="MainContent" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+
+
+    </asp:Content>

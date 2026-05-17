@@ -1,0 +1,120 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="AdminMasterPage.master.cs" Inherits="Admin_AdminMasterPage" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>Admin</title>
+    <link href="Content/bootstrap.min.css" rel="stylesheet" />
+    <style>
+        .card {
+            margin-bottom: 20px;
+        }
+
+        .card-body {
+            padding: 20px;
+        }
+
+        .sidebar {
+            height: 100%;
+            width: 200px;
+            position: fixed;
+            z-index: 1;
+            top: 0;
+            left: 0;
+            background-color: #f8f9fa; /* Light gray background */
+            padding-top: 20px;
+        }
+
+            /* Sidebar links */
+            .sidebar a {
+                padding: 10px;
+                text-decoration: none;
+                font-size: 18px;
+                color: #343a40; /* Dark gray text color */
+                display: block;
+            }
+
+                /* Change color on hover */
+                .sidebar a:hover {
+                    background-color: #343a40; /* Dark gray background on hover */
+                    color: #ffffff; /* White text on hover */
+                }
+
+        /* Main content */
+        .content {
+            padding: 20px;
+        }
+
+        .auto-style2 {
+            width: 95px;
+            height: 90px;
+        }
+
+        .auto-style3 {
+            width: 86px;
+            height: 90px;
+        }
+
+        .auto-style4 {
+            width: 98px;
+            height: 80px;
+        }
+
+        .auto-style5 {
+            width: 113px;
+            height: 133px;
+            margin-bottom: 0px;
+        }
+
+        .auto-style6 {
+            background-color: #f8f9fa; /* Light gray background */
+            padding-top: 20px;
+            text-align: center;
+        }
+    </style>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <table style="width: 100%">
+            <tr>
+                <td style="vertical-align: top; width: 195px;">
+                    <div class="auto-style6">
+                        <h1>ADMIN PANEL</h1>
+                        <a href="AdminPanel.aspx">
+                            <img src="../Images/adminIcon/user.png" class="auto-style5" border="0" /></a>
+
+                        <a href="ProductDisp.aspx">
+                            <img src="../Images/adminIcon/categories.png" class="auto-style4" border="0" /></a>
+                        <br />
+                        <br />
+
+                        <a href="AddProduct.aspx">
+                            <img src="../Images/adminIcon/addproduct.png" class="auto-style2" border="0" /></a>
+                        <br />
+                        <br />
+
+                        <a href="../Logout/Logout.aspx">
+                            <img src="../Images/adminIcon/logout.png" class="auto-style3" border="0" /></a>
+                    </div>
+                </td>
+                <td style="vertical-align: top">
+                    <div class="content">
+                        <div class="col-md-3">
+                            <div>
+                                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                                </asp:ContentPlaceHolder>
+                            </div>
+                        </div>
+                    </div>
+                </td>
+            </tr>
+        </table>
+
+
+
+    </form>
+</body>
+</html>
